@@ -10,7 +10,7 @@ let package = Package(
 			targets: ["GXCoreModule_SD_AdsWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.0")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.4")
 	],
 	targets: [
 		.target(name: "GXCoreModule_SD_AdsWrapper",
@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXCoreModule_SD_Ads",
-			url: "https://pkgs.genexus.dev/iOS/releases/GXCoreModule_SD_Ads-5.0.0.xcframework.zip",
-			checksum: "3044a0e9dba9e69bd97a23636dbdcfad187ff8184cc79c8ec2b75f4fc770b63b"
+			url: "https://pkgs.genexus.dev/iOS/releases/GXCoreModule_SD_Ads-5.0.4.xcframework.zip",
+			checksum: "24b6418d683a64fb3cae70712201daa7a59364f2d5d4b40e6011f05a7176b324"
 		)
 	]
 )
